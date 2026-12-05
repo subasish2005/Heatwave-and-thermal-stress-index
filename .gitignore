@@ -1,0 +1,6 @@
+
+data/raw/era5/*.nc
+data/processed/era5_west_bengal_hourly.csv
+data/processed/era5_daily_heat_features.csv
+data/processed/era5_daily_heat_features.parquet
+.ipynb_checkpoints/
